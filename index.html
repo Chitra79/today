@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine 💖</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  text-align: center;
+  font-family: "Courier New", cursive;
+  background: linear-gradient(135deg,#fff0f5,#ffe6f0,#ffd6e8);
+  overflow: hidden;
+  color: #ff4d6d;
+  height:100vh;
+}
+
+/* 🌸 SIDE FLOWER GRID (10 x 2) */
+.side-flowers {
+  position: fixed;
+  top: 0;
+  width: 90px;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  font-size: 26px;
+  padding: 10px;
+  gap: 8px;
+  animation: sideFloat 4s ease-in-out infinite alternate;
+}
+
+.left-side { left: 0; }
+.right-side { right: 0; }
+
+@keyframes sideFloat {
+  from { transform: translateY(0); }
+  to { transform: translateY(-15px); }
+}
+
+/* Floating Background Flowers */
+.floating {
+  position: fixed;
+  animation: floatUp linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(100vh) rotate(0deg); opacity:0; }
+  20% { opacity:1; }
+  100% { transform: translateY(-10vh) rotate(360deg); opacity:0; }
+}
+
+/* 💖 Card */
+.card {
+  margin-top: 70px;
+  padding: 40px;
+  background: rgba(255,255,255,0.75);
+  border-radius: 30px;
+  backdrop-filter: blur(15px);
+  width: 85%;
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 15px 50px rgba(255,105,135,0.5);
+  position: relative;
+  z-index: 10;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+p{
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+img {
+  height: 240px;
+  border-radius: 20px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  margin: 10px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesButton {
+  background: #ff4d6d;
+  color: white;
+}
+
+#yesButton:hover {
+  transform: scale(1.2);
+}
+
+#noButton {
+  background: #ffe6f0;
+  color: #ff4d6d;
+  position: relative;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 🌸 LEFT 10x2 -->
+<div class="side-flowers left-side">
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+    🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+</div>
+
+<!-- 🌸 CENTER 10x2 -->
+<div class="side-flowers center-side">
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+    🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+    🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+</div>
+
+<!-- 🌸 RIGHT 10x2 -->
+<div class="side-flowers right-side">
+    🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺 
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+  🌸 🌷 🌹 💖 🌺 🌸 🌷 🌹 💖 🌺
+</div>
+
+<div class="card">
+  <h1>Happy Valentine Day Sunita🥹💖</h1>
+  <p>Today and always, you are cherished and loved 🥹🌹</p>
+  <img src="image.jpg" alt="cute cat">
+  
+  <div class="buttons">
+    <button id="yesButton" onclick="sayYes()">Yes 💕</button>
+    <button id="noButton">No 😜</button>
+  </div>
+</div>
+
+<script>
+
+/* Background floating flowers */
+const emojis = ["🌸","💖","🌹","💘","💞","🌷","🌺"];
+for (let i = 0; i < 50; i++) {
+  let float = document.createElement("div");
+  float.className = "floating";
+  float.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+  float.style.left = Math.random() * 100 + "vw";
+  float.style.animationDuration = (4 + Math.random() * 6) + "s";
+  float.style.fontSize = (15 + Math.random() * 25) + "px";
+  document.body.appendChild(float);
+}
+
+/* No button runs */
+const noBtn = document.getElementById("noButton");
+noBtn.addEventListener("mouseover", function () {
+  noBtn.style.position = "absolute";
+  noBtn.style.top = Math.random() * 80 + "%";
+  noBtn.style.left = Math.random() * 80 + "%";
+});
+
+/* YES PAGE FULL FLOWERS */
+function sayYes(){
+
+  document.body.innerHTML = `
+    <style>
+      body{
+        margin:0;
+        overflow:hidden;
+        font-family:"Courier New";
+        background:#ff9eb5;
+      }
+
+      .yes-container{
+        position:relative;
+        height:100vh;
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        z-index:10;
+        color:#b3003c;
+      }
+
+      .yes-container h1{
+        font-size:60px;
+      }
+
+      .yes-container p{
+        font-size:28px;
+      }
+
+      img{
+        height:300px;
+        margin-top:20px;
+        border-radius:25px;
+        box-shadow:0 10px 40px rgba(0,0,0,0.3);
+        animation:bounce 2s infinite;
+      }
+
+      @keyframes bounce{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-15px);}
+      }
+
+      .floating{
+        position:fixed;
+        pointer-events:none;
+        animation:floatUp linear infinite;
+        z-index:5;
+        filter: drop-shadow(0 0 10px white);
+      }
+
+      @keyframes floatUp{
+        0%{transform:translateY(100vh) rotate(0deg);opacity:0;}
+        10%{opacity:1;}
+        90%{opacity:1;}
+        100%{transform:translateY(-20vh) rotate(360deg);opacity:0;}
+      }
+    </style>
+
+    <div class="yes-container">
+        <h1>Yayyyy 🥰💖</h1>
+        <p>You just made me the happiest person alive 💕🌹</p>
+        <h2>Love You So Much 💘✨</h2>
+        <img src="image.jpg">
+    </div>
+  `;
+
+  /* SUPER VISIBLE FLOWERS */
+  const emojis = ["🌸","🌺","🌷","🌹","💖","💘","💞"];
+
+  for (let i = 0; i < 300; i++) {
+    let float = document.createElement("div");
+    float.className = "floating";
+    float.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+    float.style.left = Math.random() * 100 + "vw";
+    float.style.fontSize = (40 + Math.random() * 50) + "px";
+    float.style.animationDuration = (6 + Math.random() * 6) + "s";
+    float.style.opacity = 1;
+
+    document.body.appendChild(float);
+  }
+}
+
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Sunita ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Courier New", cursive;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  background: linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffdde1,#ee9ca7);
+  background-size:400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color:white;
+  text-align:center;
+}
+
+@keyframes gradientBG{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+/* Romantic Glass Card */
+.card{
+  position:relative;
+  padding:50px 40px;
+  border-radius:30px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  box-shadow:0 15px 60px rgba(0,0,0,0.3);
+  animation: fadeIn 2s ease forwards;
+  z-index:2;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:scale(0.7);}
+  to{opacity:1; transform:scale(1);}
+}
+
+h1{
+  font-size:45px;
+  margin-bottom:15px;
+  animation: pop 1.5s ease;
+}
+
+@keyframes pop{
+  0%{transform:scale(0);}
+  80%{transform:scale(1.1);}
+  100%{transform:scale(1);}
+}
+
+p{
+  font-size:20px;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+/* Glowing Name */
+.name{
+  font-size:55px;
+  font-weight:bold;
+  margin-top:15px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 10px #fff;}
+  to{text-shadow:0 0 30px #ff4da6,0 0 60px #ff99cc;}
+}
+
+/* Flower Bloom */
+.flower{
+  font-size:70px;
+  margin-top:20px;
+  animation: bloom 3s ease infinite;
+}
+
+@keyframes bloom{
+  0%{transform:scale(0.8);}
+  50%{transform:scale(1.2);}
+  100%{transform:scale(0.8);}
+}
+
+/* Floating Hearts */
+.heart{
+  position:fixed;
+  font-size:18px;
+  animation: floatUp 8s linear infinite;
+  opacity:0.8;
+  z-index:1;
+}
+
+@keyframes floatUp{
+  0%{transform:translateY(100vh) scale(0.5);}
+  100%{transform:translateY(-10vh) scale(1.2);}
+}
+
+/* Sparkle */
+.sparkle{
+  position:fixed;
+  font-size:12px;
+  animation: sparkle 4s linear infinite;
+  opacity:0.6;
+  z-index:1;
+}
+
+@keyframes sparkle{
+  0%{transform:translateY(100vh);}
+  100%{transform:translateY(-10vh);}
+}
+
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Thank You 💖</h1>
+  <p>
+    You are my peace.<br>
+    My happiness.<br>
+    My forever. ✨
+  </p>
+
+  <div class="name">Sunita ❤️</div>
+  <div class="flower">🌸</div>
+</div>
+
+<script>
+
+/* Floating Hearts */
+for(let i=0;i<30;i++){
+  let heart=document.createElement("div");
+  heart.className="heart";
+  heart.innerHTML="💖";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(5+Math.random()*5)+"s";
+  document.body.appendChild(heart);
+}
+
+/* Sparkles */
+for(let i=0;i<25;i++){
+  let star=document.createElement("div");
+  star.className="sparkle";
+  star.innerHTML="✨";
+  star.style.left=Math.random()*100+"vw";
+  star.style.animationDuration=(3+Math.random()*4)+"s";
+  document.body.appendChild(star);
+}
+
+/* Heart Burst On Load */
+window.onload = function(){
+  for(let i=0;i<20;i++){
+    let burst=document.createElement("div");
+    burst.innerHTML="💗";
+    burst.style.position="absolute";
+    burst.style.left="50%";
+    burst.style.top="50%";
+    burst.style.fontSize="20px";
+    burst.style.transform=`translate(${Math.random()*400-200}px, ${Math.random()*400-200}px)`;
+    burst.style.opacity="0";
+    burst.style.transition="1s";
+    document.body.appendChild(burst);
+    setTimeout(()=>{ burst.style.opacity="1"; },100);
+    setTimeout(()=>{ burst.remove(); },1500);
+  }
+};
+
+</script>
+
+</body>
+</html>
